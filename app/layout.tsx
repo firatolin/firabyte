@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import './globals.css';
 import { ThemeProvider } from './providers';
 import SessionProviderWrapper from './session-provider';
@@ -63,7 +62,7 @@ export const metadata: Metadata = {
   },
   // 👇 AdSense verification meta tag
   other: {
-    'google-adsense-account': 'ca-pub-8080661104109698',
+    'google-adsense-account': 'ca-pub-7136129654009577',
   },
 };
 
@@ -120,11 +119,10 @@ export default function RootLayout({
         />
 
         {/* Google AdSense Verification Script */}
-        <Script
+        <script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8080661104109698"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7136129654009577"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
         />
       </head>
       <body className="antialiased">
